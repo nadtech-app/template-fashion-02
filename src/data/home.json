@@ -1,0 +1,90 @@
+{
+ "banners": [
+  "/images/banner-1-3j1.webp",
+  "/images/banner-2-4j1.webp"
+ ],
+ "benefits": [
+  {
+   "title": "Freeship cho đơn hàng 2tr",
+   "icon": "truck-fast"
+  },
+  {
+   "title": "Cam kết chính hãng 100%",
+   "icon": "memo-circle-check"
+  },
+  {
+   "title": "7 ngày đổi/trả lỗi từ NSX",
+   "icon": "arrow-rotate-right"
+  },
+  {
+   "title": "Bảo hành lên đến 5 năm",
+   "icon": "shield-check"
+  }
+ ],
+ "promo": {
+  "image": "/images/category-2-6j1.webp",
+  "title": "Waxed Canvas",
+  "desc": "Chất liệu 160 năm tuổi Waxed Canvas từ Halley Stevensons",
+  "cta": "Khám phá",
+  "href": "/balo-6p.html",
+  "side": {
+   "image": "/images/category-1-5j1.webp",
+   "href": "/tui-xach-48p.html"
+  }
+ },
+ "featured": {
+  "title": "Sản phẩm nổi bật",
+  "products": [
+   "balo-laptop-15-6-inch-da-ngan-chua-stargo-viago-7",
+   "can-dien-tu-cam-tay-sakos-ns14-6",
+   "tui-dung-do-ca-nhan-mark-ryden-travel-toiletry-bag-mr86-5",
+   "vali-keo-goby-london-gb-2417-size-25-inch-4",
+   "vali-co-dai-stargo-artia-size-28-inch-3",
+   "balo-laptop-arctic-hunter-men-casual-ma-bah581-2",
+   "balo-thoi-trang-topo-designs-rover-pack-classic-20l-1"
+  ]
+ },
+ "latest": {
+  "title": "Sản phẩm mới",
+  "products": [
+   "tui-dung-phu-kien-du-lich-stargo-comfy-8",
+   "balo-laptop-15-6-inch-da-ngan-chua-stargo-viago-7",
+   "can-dien-tu-cam-tay-sakos-ns14-6",
+   "tui-dung-do-ca-nhan-mark-ryden-travel-toiletry-bag-mr86-5",
+   "vali-keo-goby-london-gb-2417-size-25-inch-4",
+   "vali-co-dai-stargo-artia-size-28-inch-3",
+   "balo-laptop-arctic-hunter-men-casual-ma-bah581-2",
+   "balo-thoi-trang-topo-designs-rover-pack-classic-20l-1"
+  ]
+ },
+ "bannerList": [
+  "/images/banner-2-4j1.webp",
+  "/images/banner-1-3j1.webp"
+ ],
+ "news": {
+  "title": "Tin tức mới",
+  "posts": [
+   "balo-laptop-chong-trom-bange-bg-7216-phong-cach-tre-trung-nang-dong-5a",
+   "balo-arctic-hunter-xuat-xu-o-dau-co-tot-khong-co-nen-mua-khong-4a",
+   "diem-danh-cac-thiet-ke-balo-sakos-moi-ve-hang-chuan-xin-dung-thich-me-3a",
+   "black-friday-sale-ngap-loi-voi-deal-giam-gia-cuc-soc-den-70-lon-nhat-nam-2a",
+   "top-4-mau-tui-du-lich-co-lon-de-ve-que-du-lich-1a"
+  ]
+ },
+ "partners": {
+  "title": "Đại lý chính hãng của hơn 30 thương hiệu quốc tế",
+  "logos": [
+   "/images/logo-2-29j1.webp",
+   "/images/logo-5-28j1.webp",
+   "/images/logo-11-27j1.webp",
+   "/images/logo-6-26j1.webp",
+   "/images/logo-4-25j1.webp",
+   "/images/logo-8-24j1.webp",
+   "/images/logo-7-23j1.webp",
+   "/images/logo-10-22j1.webp",
+   "/images/logo-9-21j1.webp",
+   "/images/logo-3-20j1.webp",
+   "/images/logo-1-19j1.webp"
+  ]
+ }
+}

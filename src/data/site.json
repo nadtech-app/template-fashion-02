@@ -1,0 +1,313 @@
+{
+ "name": "BuffBag",
+ "logo": "/images/logo-2j1.webp",
+ "logoWhite": "/images/logo-white-1j1.webp",
+ "favicon": "/images/favicon.webp",
+ "metaTitle": "BuffBag",
+ "metaDescription": "",
+ "contact": {
+  "phone": "0859571638",
+  "phoneDisplay": "0859.571.638",
+  "email": "nad.duyna@gmail.com",
+  "zalo": "https://zalo.me/0859571638",
+  "facebook": "https://www.facebook.com/Saccapabha",
+  "messenger": "https://m.me/Saccapabha",
+  "address": "Xã Xuân Thới Sơn, TP.HCM",
+  "map": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001",
+  "mapEmbed": "https://maps.google.com/maps?q=10.8760099%2C106.6060001&output=embed",
+  "hours": [
+   "Thứ 2 - Thứ 7: 8:00 - 17:30",
+   "Chủ nhật: 8:00 - 12:00"
+  ]
+ },
+ "nav": [
+  {
+   "href": "/gioi-thieu-2c.html",
+   "title": "Giới thiệu",
+   "mega": false,
+   "children": []
+  },
+  {
+   "href": "/san-pham.html",
+   "title": "Hàng mới về",
+   "mega": false,
+   "children": []
+  },
+  {
+   "href": "/balo-6p.html",
+   "title": "Balo",
+   "mega": true,
+   "children": [
+    {
+     "href": "/balo-nam-12p.html",
+     "title": "Balo nam",
+     "image": "/images/balo-nam-37j1.webp"
+    },
+    {
+     "href": "/balo-nu-13p.html",
+     "title": "Balo nữ",
+     "image": "/images/balo-nu-36j1.webp"
+    },
+    {
+     "href": "/balo-du-lich-14p.html",
+     "title": "Balo du lịch",
+     "image": "/images/balo-du-lich-14j1.webp"
+    },
+    {
+     "href": "/balo-laptop-15p.html",
+     "title": "Balo laptop",
+     "image": "/images/balo-laptop-46j1.webp"
+    },
+    {
+     "href": "/balo-hoc-sinh-16p.html",
+     "title": "Balo học sinh",
+     "image": "/images/balo-hoc-sinh-48j1.webp"
+    },
+    {
+     "href": "/balo-chong-trom-17p.html",
+     "title": "Balo chống trộm",
+     "image": "/images/balo-chong-trom-47j1.webp"
+    },
+    {
+     "href": "/balo-da-18p.html",
+     "title": "Balo da",
+     "image": "/images/balo-da-68j1.webp"
+    },
+    {
+     "href": "/balo-chong-nuoc-19p.html",
+     "title": "Balo chống nước",
+     "image": "/images/balo-chong-nuoc-47j1.webp"
+    },
+    {
+     "href": "/balo-keo-20p.html",
+     "title": "Balo kéo",
+     "image": "/images/balo-keo-44j1.webp"
+    },
+    {
+     "href": "/balo-tre-em-21p.html",
+     "title": "Balo trẻ em",
+     "image": "/images/balo-tre-em-45j1.webp"
+    }
+   ]
+  },
+  {
+   "href": "/vali-7p.html",
+   "title": "Vali",
+   "mega": false,
+   "children": []
+  },
+  {
+   "href": "/phu-kien-8p.html",
+   "title": "Phụ kiện",
+   "mega": false,
+   "children": []
+  },
+  {
+   "href": "/thuong-hieu-9p.html",
+   "title": "Thương hiệu",
+   "mega": false,
+   "children": []
+  },
+  {
+   "href": "/flash-sale-156c.html",
+   "title": "Flash Sale",
+   "mega": false,
+   "children": []
+  },
+  {
+   "href": "/tin-tuc-4n.html",
+   "title": "Tin tức",
+   "mega": false,
+   "children": [
+    {
+     "href": "/tin-khuyen-mai-10n.html",
+     "title": "Tin khuyến mãi",
+     "image": null
+    },
+    {
+     "href": "/tin-thoi-trang-11n.html",
+     "title": "Tin thời trang",
+     "image": null
+    }
+   ]
+  },
+  {
+   "href": "/lien-he.html",
+   "title": "Liên hệ",
+   "mega": false,
+   "children": []
+  }
+ ],
+ "footer": {
+  "columns": [
+   {
+    "title": "Về chúng tôi",
+    "links": [
+     {
+      "title": "Giới thiệu",
+      "href": "/gioi-thieu-2c.html"
+     },
+     {
+      "title": "Liên hệ",
+      "href": "/lien-he.html"
+     },
+     {
+      "title": "Điều khoản sử dụng",
+      "href": "#"
+     },
+     {
+      "title": "Chính sách bảo mật",
+      "href": "#"
+     }
+    ]
+   },
+   {
+    "title": "Danh mục",
+    "links": [
+     {
+      "title": "Balo",
+      "href": "/balo-6p.html"
+     },
+     {
+      "title": "Vali",
+      "href": "/vali-7p.html"
+     },
+     {
+      "title": "Túi xách",
+      "href": "/tui-xach-48p.html"
+     },
+     {
+      "title": "Phụ kiện",
+      "href": "/phu-kien-8p.html"
+     }
+    ]
+   },
+   {
+    "title": "Hỗ trợ",
+    "links": [
+     {
+      "title": "Hướng dẫn mua hàng",
+      "href": "#"
+     },
+     {
+      "title": "Hướng dẫn thanh toán",
+      "href": "#"
+     },
+     {
+      "title": "Hướng dẫn giao hàng",
+      "href": "#"
+     },
+     {
+      "title": "Hướng dẫn đổi trả",
+      "href": "#"
+     }
+    ]
+   }
+  ],
+  "social": [
+   {
+    "title": "Facebook",
+    "icon": "facebook",
+    "href": "https://www.facebook.com/Saccapabha"
+   },
+   {
+    "title": "Messenger",
+    "icon": "messenger",
+    "href": "https://m.me/Saccapabha"
+   },
+   {
+    "title": "Zalo",
+    "icon": "zalo",
+    "href": "https://zalo.me/0859571638"
+   }
+  ],
+  "badge": "/images/logo-da-thong-bao-bo-cong-thuong-18j1.webp"
+ },
+ "sidebar": {
+  "categories": [
+   {
+    "href": "/balo-6p.html",
+    "title": "Balo",
+    "children": [
+     {
+      "href": "/balo-nam-12p.html",
+      "title": "Balo nam"
+     },
+     {
+      "href": "/balo-nu-13p.html",
+      "title": "Balo nữ"
+     },
+     {
+      "href": "/balo-du-lich-14p.html",
+      "title": "Balo du lịch"
+     },
+     {
+      "href": "/balo-laptop-15p.html",
+      "title": "Balo laptop"
+     },
+     {
+      "href": "/balo-hoc-sinh-16p.html",
+      "title": "Balo học sinh"
+     },
+     {
+      "href": "/balo-chong-trom-17p.html",
+      "title": "Balo chống trộm"
+     },
+     {
+      "href": "/balo-da-18p.html",
+      "title": "Balo da"
+     },
+     {
+      "href": "/balo-chong-nuoc-19p.html",
+      "title": "Balo chống nước"
+     },
+     {
+      "href": "/balo-keo-20p.html",
+      "title": "Balo kéo"
+     },
+     {
+      "href": "/balo-tre-em-21p.html",
+      "title": "Balo trẻ em"
+     }
+    ]
+   },
+   {
+    "href": "/vali-7p.html",
+    "title": "Vali",
+    "children": []
+   },
+   {
+    "href": "/phu-kien-8p.html",
+    "title": "Phụ kiện",
+    "children": []
+   }
+  ],
+  "tags": [
+   {
+    "title": "Balo đi học",
+    "href": "/san-pham.html?q=balo+đi+học"
+   },
+   {
+    "title": "Túi đeo chéo",
+    "href": "/san-pham.html?q=túi+đeo+chéo"
+   },
+   {
+    "title": "Vali kéo",
+    "href": "/san-pham.html?q=vali+kéo"
+   },
+   {
+    "title": "Balo nam",
+    "href": "/san-pham.html?q=balo+nam"
+   },
+   {
+    "title": "Túi nam",
+    "href": "/san-pham.html?q=túi+nam"
+   },
+   {
+    "title": "Túi du lịch",
+    "href": "/san-pham.html?q=túi+du+lịch"
+   }
+  ]
+ },
+ "breadcrumbBg": "/images/bg-default.webp"
+}
