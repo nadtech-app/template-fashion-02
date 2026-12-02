@@ -2,8 +2,8 @@ import Link from "next/link";
 import { site } from "@/lib/data";
 
 const icons: Record<string, React.ReactNode> = {
-  facebook: <svg viewBox="0 0 24 24" className="size-4" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.5 1.5-1.5H17V2h-2.6C11.6 2 11 3.8 11 6v2H9v3h2v11h3V11h2.4l.6-3z" /></svg>,
-  messenger: <svg viewBox="0 0 24 24" className="size-4" fill="currentColor"><path d="M12 2C6.4 2 2 6.1 2 11.5c0 2.9 1.3 5.4 3.4 7.1V22l3.1-1.7c1.1.3 2.3.5 3.5.5 5.6 0 10-4.1 10-9.5S17.6 2 12 2zm1 12.6-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7-5.5 5.8z" /></svg>,
+  facebook: <i className="fa-brands fa-facebook-f size-4" aria-hidden="true" />,
+  messenger: <i className="fa-brands fa-facebook-messenger size-4" aria-hidden="true" />,
   zalo: <span className="text-[10px] font-bold">Zalo</span>,
 };
 
